@@ -7,6 +7,6 @@
 ## About Me
 
 - Passionate about **machine learning-powered website development**
-- Open to collaborations on **AI + Web Dev projects**
+- Open to collaborations on **full-stack AI projects**
 - Avid football fan
 - Reach me at: **[kaleabalebachew3@gmail.com](mailto:kaleabalebachew3@gmail.com)**
